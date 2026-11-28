@@ -8,4 +8,4 @@ How it works:
 3. Research first: what people are looking for and needing to learn about the topic. Then write the whole book, build the PDF, and prepare the sales kit.
 4. Everything is a DRAFT for Raul's approval. Nothing publishes. Raul publishes himself.
 
-The weekly scheduled run (Tuesdays, run by Muse) uses the same queue and the same rules.
+The scheduled runs (Tuesdays and Thursdays, run by Muse) use the same queue and the same rules — two titles a week, one per run.
